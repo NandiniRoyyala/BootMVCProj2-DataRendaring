@@ -1,0 +1,45 @@
+
+#eMployee information
+org:
+ nit:
+ #simple properties
+  eno: 1001
+  ename: nandini
+  #for array property
+  favColors:
+       -red
+       -blue
+       -green
+       #for list collections
+  nickNames:
+            -lucky
+            -bobby
+            -bablue
+       #for set collection
+  phonenumbers:
+         -999999999
+          -888888888     
+          -555555555
+       #for map collection
+  idDetails:
+          aadhar:11234AS344
+          voter:8884FKE
+          panNo:12567RN
+       #for HAS-Aproperty
+  Company:
+        id:89403
+        name:HCL
+        addrs:hyd
+        size:300   
+       
+            
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  

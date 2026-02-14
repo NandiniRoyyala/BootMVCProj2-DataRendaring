@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;BootMVCProj01-FirstApplication/src/main/webapp/WEB-INF/pages/welcome.jsp&apos; to &apos;showdata.jsp&apos;" description="Rename resource &apos;welcome.jsp&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/webapp/WEB-INF/pages/welcome.jsp" name="showdata.jsp" stamp="1752856984411" updateReferences="true"/>
+</session>

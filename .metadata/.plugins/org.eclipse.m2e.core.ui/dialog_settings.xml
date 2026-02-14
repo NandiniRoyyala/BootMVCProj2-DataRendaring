@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="C:\Users\R NANDINI\OneDrive\Desktop\SpringBoot\IOCProject10-StstergyDP-SolvingAmbigutyProblemHavingLooseCouple"/>
+			<item value="C:\Users\R NANDINI\OneDrive\Desktop\SpringBoot\IOCProject12_SpringBeanLifeCycle\src\main\java\com\nt\main\SpringbeanlifecycleTest.java"/>
+			<item value="C:\Users\R NANDINI\OneDrive\Desktop\SpringBoot\IOCProject11-I18nInSpring\src\main\java\com\nt\main\SpringI18nTest.java"/>
+			<item value="C:\Users\R NANDINI\OneDrive\Desktop\SpringBoot\IOCProject10-StstergyDP-SolvingAmbigutyProblemHavingLooseCouple\src\main\java\com\nt\main\StartergyDpTest.java"/>
+			<item value="C:\Users\R NANDINI\OneDrive\Desktop\SpringBoot\IOCProject7-StstergyDP-maven-Scopes\src\main\java\com\nt\main\SpringbeanscopeTest.java"/>
+			<item value="C:\Users\R NANDINI\OneDrive\Desktop\SpringBoot\IOCProject8-StstergyDP-maven2\src\main\java\com\nt\sbeans\WishMessageGenerator.java"/>
+			<item value="C:\Users\R NANDINI\Desktop\SpringBoot\IOCProject5-StstergyDP-maven"/>
+			<item value="C:\Users\R NANDINI\Desktop\SpringBoot\IOCProject5-StstergyDP-maven\src\main\java\com\nt\main\StartergyDpTest.java"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="defaultLocal"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+			<item value="com.nt.main"/>
+			<item value="nt"/>
+			<item value="com.nt.sbeans"/>
+		</list>
+		<list key="groupId">
+			<item value="nt"/>
+		</list>
+		<list key="artifactId">
+			<item value="IOCProject_ShoppingCartSystem"/>
+			<item value="IOCProject_FactoryBean"/>
+			<item value="IOCProject13_FactoryBean"/>
+			<item value="IOCProject12_SpringBeanLifeCycle"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+	<section name="org.eclipse.m2e.core.ui.internal.wizards.CustomArchetypeDialog">
+		<list key="archetypeGroupId">
+			<item value="org.apache.maven.archetypes"/>
+			<item value="nt"/>
+		</list>
+		<list key="archetypeArtifactId">
+			<item value="maven-archetype-quickstart"/>
+			<item value="IOCProject12_Springbeanlifecycle"/>
+		</list>
+		<list key="archetypeVersion">
+			<item value="1.5"/>
+		</list>
+		<list key="repositoryUrl">
+			<item value=""/>
+		</list>
+	</section>
+</section>

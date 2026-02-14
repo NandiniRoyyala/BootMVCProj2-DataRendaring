@@ -1,0 +1,6 @@
+127.0.0.1 - - [01/Aug/2025:10:46:55 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [01/Aug/2025:10:46:56 +0530] "GET /BootMVCProj05-DataBinding/WEB-INF/classes/com/nt/BootMvcProj05DataBindingApplication.java HTTP/1.1" 404 682
+0:0:0:0:0:0:0:1 - - [01/Aug/2025:10:46:57 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+0:0:0:0:0:0:0:1 - - [01/Aug/2025:10:47:11 +0530] "GET /BootMVCProj05-DataBinding/ HTTP/1.1" 200 134
+0:0:0:0:0:0:0:1 - - [01/Aug/2025:10:47:21 +0530] "GET /BootMVCProj05-DataBinding/register HTTP/1.1" 200 578
+0:0:0:0:0:0:0:1 - - [01/Aug/2025:10:47:22 +0530] "POST /BootMVCProj05-DataBinding/register HTTP/1.1" 400 277

@@ -1,0 +1,4 @@
+#Tomcat publish data
+#Fri Aug 01 10:46:39 IST 2025
+org.eclipse.jst.jee.server\:/binary\:C\:\\Users\\R\ NANDINI\\.m2\\repository\\org\\apache\\tomcat\\embed\\tomcat-embed-el\\10.1.43\\tomcat-embed-el-10.1.43.jar=WEB-INF/lib/tomcat-embed-el-10.1.43.jar
+org.eclipse.jst.jee.server\:/binary\:C\:\\Users\\R\ NANDINI\\.m2\\repository\\org\\apache\\tomcat\\embed\\tomcat-embed-jasper\\10.1.43\\tomcat-embed-jasper-10.1.43.jar=WEB-INF/lib/tomcat-embed-jasper-10.1.43.jar

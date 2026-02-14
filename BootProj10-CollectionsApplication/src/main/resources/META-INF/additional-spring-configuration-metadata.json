@@ -1,0 +1,110 @@
+{"properties": [
+  {
+    "name": "org.nit.company.id",
+    "type": "java.lang.String",
+    "description": "A description for 'org.nit.company.id'"
+  },
+  {
+    "name": "org.nit.idDetails.adharid",
+    "type": "java.lang.String",
+    "description": "A description for 'org.nit.idDetails.adharid'"
+  }
+]} "description": "A description for 'org.nit.company.id'"
+  },
+  {
+    "name": "org.nit.company.name",
+    "type": "java.lang.String",
+    "description": "A description for 'org.nit.company.name'"
+  }
+]} "description": "A description for 'org.nit.company.id'"
+  },
+  {
+    "name": "org.nt.favcolor",
+    "type": "java.lang.String",
+    "description": "A description for 'org.nt.favcolor'"
+  }
+]} "description": "A description for 'org.nit.company.id'"
+  },
+  {
+    "name": "org.nit.favcolor",
+    "type": "java.lang.String",
+    "description": "A description for 'org.nit.favcolor'"
+  }
+]} "description": "A description for 'org.nit.company.id'"
+  },
+  {
+    "name": "org.nit.favcolor[0]",
+    "type": "java.lang.String",
+    "description": "A description for 'org.nit.favcolor[0]'"
+  }
+]} "description": "A description for 'org.nit.company.id'"
+  },
+  {
+    "name": "org.nit.idDetails.passport",
+    "type": "java.lang.String",
+    "description": "A description for 'org.nit.idDetails.passport'"
+  }
+]} "description": "A description for 'org.nit.company.id'"
+  },
+  {
+    "name": "org.nit.idDetails.passport",
+    "type": "java.lang.String",
+    "description": "A description for 'org.nit.idDetails.passport'"
+  }
+]} "description": "A description for 'org.nit.company.id'"
+  },
+  {
+    "name": "org.nit.nicknames[0]",
+    "type": "java.lang.String",
+    "description": "A description for 'org.nit.nicknames[0]'"
+  }
+]} "description": "A description for 'org.nit.company.id'"
+  },
+  {
+    "name": "org.nit.phonenumber[0]",
+    "type": "java.lang.String",
+    "description": "A description for 'org.nit.phonenumber[0]'"
+  }
+]} "description": "A description for 'org.nit.company.id'"
+  },
+  {
+    "name": "org.nit.ename",
+    "type": "java.lang.String",
+    "description": "A description for 'org.nit.ename'"
+  }
+]} "description": "A description for 'org.nit.company.id'"
+  },
+  {
+    "name": "org.nit.favcolor[0]",
+    "type": "java.lang.String",
+    "description": "A description for 'org.nit.favcolor[0]'"
+  }
+]} "description": "A description for 'org.nit.company.id'"
+  },
+  {
+    "name": "org.nit.nicknames[0]",
+    "type": "java.lang.String",
+    "description": "A description for 'org.nit.nicknames[0]'"
+  }
+]} "description": "A description for 'org.nit.company.id'"
+  },
+  {
+    "name": "org.nit.idDetails.adharid",
+    "type": "java.lang.String",
+    "description": "A description for 'org.nit.idDetails.adharid'"
+  }
+]} "description": "A description for 'org.nit.company.id'"
+  },
+  {
+    "name": "org.nit.idDetails.adharid",
+    "type": "java.lang.String",
+    "description": "A description for 'org.nit.idDetails.adharid'"
+  }
+]} "description": "A description for 'org.nit.company.id'"
+  },
+  {
+    "name": "org.nit.company.addrs",
+    "type": "java.lang.String",
+    "description": "A description for 'org.nit.company.addrs'"
+  }
+]}

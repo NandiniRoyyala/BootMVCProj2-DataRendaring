@@ -1,0 +1,55 @@
+package com.nt.controller;
+
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+import com.nt.service.IWishmesgservice;
+
+@Controller
+public class WishMesgOperationsController {
+	@Autowired
+	private IWishmesgservice service;
+
+	@GetMapping("/")
+	public String showHomePage() {
+		System.out.println("WishMesgOperationsController.showHomePage()");
+		//return LVN
+		return "welcome";
+	}
+	@RequestMapping("/season")
+	public String showWishMessage(Map<String,Object> map) {
+		//use service
+		String msg=service.showwishmessage();
+		//add modal attributes(simpl evalues)
+		map.put("name", "rani");
+		map.put("age",30);
+		//add modal attributes(array,collections)
+		map.put("nickNames", new String[] {"bunny","bonny","lucky","bablu","Ammu"});
+		map.put("friends", List.of("sindhi","siri","trivani","asha"));
+		map.put("phones",Set.of(34567889,987654345,98765456));
+		map.put("idDetails",Map.of("Addhar", 765456789,"Votreid", 758877, "panNo", 766678));
+		//keep the results in the shared memory as modal attribute
+		map.put("resultmsg", msg);
+		// LVN
+		return "display";
+	}
+		
+		@RequestMapping("/report")
+		public String showReport()throws Exception{
+			return "show_report";
+			
+		}
+		
+	/*	@RequestMapping("/REQUEST")
+		public String showReport1()throws Exception{
+			return "show_report1";*/
+			
+				
+	}
+

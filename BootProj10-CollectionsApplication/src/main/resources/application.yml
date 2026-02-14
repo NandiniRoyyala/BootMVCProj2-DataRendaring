@@ -1,0 +1,33 @@
+# Conversion to YAML from Properties formar report
+# Errors:
+# - Direct assignment 'org.nit.favcolor=yellow' can not be combined with sequence assignment 'org.nit.favcolor[0]...'. Direct assignments are dropped!
+# Warnings:
+# - The yaml file had comments which are lost in the refactoring!
+spring:
+  application:
+    name: BootProj10-Collections
+org:
+  nit:
+    eno: 101
+    ename: nandini
+    favcolor:
+    - red
+    nicknames:
+    - bobby
+    - bablu
+    - lucky
+    phonenumber:
+    - 123456789
+    - 987654321
+    - 111222333
+    idDetails:
+      adharid: AA234BB234
+      voterid: BA3443GG2233
+      passport: IND5437858
+    company:
+      id: 2010
+      name: lucky
+      addrs: village
+      size: 10000
+  nt:
+    favcolor: pink

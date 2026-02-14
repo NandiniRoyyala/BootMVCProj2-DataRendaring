@@ -1,0 +1,72 @@
+package com.nt.service;
+
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.nt.BootJpaProj1OneToManyByAssociationApplication;
+import com.nt.entity.IPELPlayer;
+import com.nt.entity.IPLTeam;
+import com.nt.repository.IPELPlayerRepository;
+import com.nt.repository.IPLTeamRepository;
+import com.nt.runners.OneToManyAssociationTestRunner;
+
+@Service
+public class IPLLeagueMgmServiceImpl implements IIPLLeagueMgmService {
+
+    private final BootJpaProj1OneToManyByAssociationApplication bootJpaProj1OneToManyByAssociationApplication;
+
+    private final OneToManyAssociationTestRunner oneToManyAssociationTestRunner;
+	@Autowired
+	private IPLTeamRepository teamRepo;
+	@Autowired
+	private IPELPlayerRepository playerRepo;
+
+    IPLLeagueMgmServiceImpl(OneToManyAssociationTestRunner oneToManyAssociationTestRunner, BootJpaProj1OneToManyByAssociationApplication bootJpaProj1OneToManyByAssociationApplication) {
+        this.oneToManyAssociationTestRunner = oneToManyAssociationTestRunner;
+        this.bootJpaProj1OneToManyByAssociationApplication = bootJpaProj1OneToManyByAssociationApplication;
+    }
+
+	@Override
+	public String registerIPLTeam(IPLTeam team) {
+		int idVal=teamRepo.save(team).getTid();
+		return "Team saved having player with the id value::"+idVal;
+	}
+
+//	@Override
+//	public String registerIPELPlayer(List<IPELPlayer> list) {
+//		//use repo
+//		List<IPELPlayer> savedList=playerRepo.save(list);
+//		//gather only id values from saved list
+//		List<Integer> ids=savedList.stream().map(IPELPlayer::getPid).collect(Collectors.toList());
+//	
+//		return ids.size()+"players and thiere team is saved with id values::"+ids;
+//	}
+public void saveDataUsingParent() {
+	 IPLTeam Team = new IPLTeam("raja","hyd","abc");
+	 IPELPlayer player1 = new IPELPlayer("cricket","abc",123d);
+	 IPELPlayer player2 = new IPELPlayer("Khabadi","efg",456d);
+	   player1.setTeam(Team);
+	   player2.setTeam(Team);
+	      Set<IPELPlayer>iplset=  new HashSet();
+	      	iplset.add(player1);
+	      	iplset.add(player2);
+	      	
+	      	playerRepo.saveAll(iplset);
+	      	System.out.println("Impl Team associtated IMPLPLAYES data SAVE()");
+	 
+	
+}
+
+@Override
+public String registerIPELPlayer(List<IPELPlayer> list) {
+	// TODO Auto-generated method stub
+	return null;
+}
+	
+	
+
+}
